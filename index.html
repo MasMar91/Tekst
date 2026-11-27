@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #000000;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 8vw;
+      font-weight: 600;
+      text-align: center;
+      padding: 20px;
+      box-sizing: border-box;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+  <div id="text"></div>
+  <script>
+    const teksty = {
+      "fkz9": "Tekst_1",
+      "ks9a": "Tekst 2",
+      "k2s": "Tekst 3",
+      "si4n": "Tekst_4",
+      "1kzy": "Tekst 5",
+      "wps6": "Tekst 6",
+      "stfe": "Tekst_7",
+      "q0k5": "Tekst 8",
+      "sjtb": "Tekst 9",
+      "wotr": "Tekst_10",
+      "kstr": "Tekst 11",
+      "wzyr": "Tekst 12",
+      "qz3d": "Tekst_13",
+      "pwfh": "Tekst 14",
+      "wzrb": "Tekst 15",
+      "wsre": "Tekst_16",
+      "42b5": "Tekst 17",
+      "s4co": "Tekst 18",
+      "gjrt": "Tekst_19",
+      "4jhd": "Tekst 20"
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    document.getElementById("text").innerText = teksty[id] || "Brak dostępu";
+  </script>
+</body>
+</html>
